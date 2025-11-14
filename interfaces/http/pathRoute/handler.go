@@ -1,0 +1,48 @@
+package pathRoute
+
+import (
+	"net/http"
+	"strconv"
+	"wells-backend/application/mappers"
+	"wells-backend/application/usecases"
+	"wells-backend/pkg/response"
+
+	"github.com/gin-gonic/gin"
+)
+
+type PathRouteHandler struct {
+	usecase usecases.PathRouteUsecase
+}
+
+func NewPathRouteHandler(usecase usecases.PathRouteUsecase) *PathRouteHandler {
+	return &PathRouteHandler{
+		usecase: usecase,
+	}
+}
+
+func (h *PathRouteHandler) GetAllRoutes(c *gin.Context) {
+	name := c.Query("name")
+	pageStr := c.Query("page")
+	limitStr := c.Query("limit")
+
+	page, _ := strconv.Atoi(pageStr)
+	limit, _ := strconv.Atoi(limitStr)
+
+	if page <= 0 {
+		page = 1
+	}
+	if limit <= 0 {
+		limit = 10
+	}
+
+	offset := (page - 1) * limit
+
+	routes, total, err := h.usecase.GetAllRoutes(name, limit, offset)
+	if err != nil {
+		response.ErrorResponse(c.Writer, http.StatusInternalServerError, "Failed to fetch routes", err.Error())
+		return
+	}
+	paging := mappers.ToPagingResponseFlat(routes, page, limit, total)
+
+	response.SuccessResponsePaging(c.Writer, "Routes fetched successfully", paging)
+}

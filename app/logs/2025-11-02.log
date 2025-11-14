@@ -1,0 +1,146 @@
+2025/11/02 00:16:40 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 00:16:40 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 00:16:40 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 00:16:41 server.go:57: [INFO] Initializing server...
+2025/11/02 00:16:41 server.go:70: [INFO] Setting up router...
+2025/11/02 00:16:41 server.go:109: [INFO] All routes have been auto-seeded to database
+2025/11/02 00:16:41 server.go:72: [INFO] Router setup completed.
+2025/11/02 00:16:41 server.go:115: [INFO] Starting server at :8080...
+2025/11/02 00:16:59 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 00:16:59 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 00:16:59 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 00:16:59 server.go:57: [INFO] Initializing server...
+2025/11/02 00:16:59 server.go:70: [INFO] Setting up router...
+2025/11/02 00:16:59 server.go:109: [INFO] All routes have been auto-seeded to database
+2025/11/02 00:16:59 server.go:72: [INFO] Router setup completed.
+2025/11/02 00:16:59 server.go:115: [INFO] Starting server at :8080...
+2025/11/02 19:58:21 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 19:58:21 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 19:58:21 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 19:58:22 server.go:57: [INFO] Initializing server...
+2025/11/02 19:58:22 server.go:70: [INFO] Setting up router...
+2025/11/02 19:58:22 server.go:109: [INFO] All routes have been auto-seeded to database
+2025/11/02 19:58:22 server.go:72: [INFO] Router setup completed.
+2025/11/02 19:58:22 server.go:115: [INFO] Starting server at :8080...
+2025/11/02 20:01:48 server.go:79: [DEBUG] Request to POST /api/v1/warehouses
+2025/11/02 20:01:48 server.go:80: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[191] Content-Type:[application/json] Postman-Token:[d2b6c873-dd60-455c-9e7b-cb2eeabac415] User-Agent:[PostmanRuntime/7.49.1]]
+2025/11/02 20:02:16 server.go:79: [DEBUG] Request to POST /api/v1/users/login
+2025/11/02 20:02:16 server.go:80: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[69] Content-Type:[application/json] Postman-Token:[743cf8c6-1c16-4df7-846b-754bbcd7551e] User-Agent:[PostmanRuntime/7.49.1]]
+2025/11/02 20:02:52 server.go:79: [DEBUG] Request to POST /api/v1/route-access/create
+2025/11/02 20:02:52 server.go:80: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTIwMjY3LCJpYXQiOjE3NjE4MzM4Njd9.Igm1UzYkdF93ewKb1lHNHN3laDL8nWC0J5cdAiGZE0k] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[122] Content-Type:[application/json] Postman-Token:[b0c6ed61-4261-43a6-a15a-e3d7ba0e46a1] User-Agent:[PostmanRuntime/7.49.1]]
+2025/11/02 20:03:07 server.go:79: [DEBUG] Request to POST /api/v1/route-access/create
+2025/11/02 20:03:07 server.go:80: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYyMTc0OTM2LCJpYXQiOjE3NjIwODg1MzZ9.C1AZMsJRqMWYrEhrziFK0V2EMOhiGSAx27cfIImTFQ4] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[122] Content-Type:[application/json] Postman-Token:[90edf19d-a516-4f78-bd22-bb2fde3830cb] User-Agent:[PostmanRuntime/7.49.1]]
+2025/11/02 20:03:16 server.go:79: [DEBUG] Request to POST /api/v1/warehouses
+2025/11/02 20:03:16 server.go:80: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYyMTc0OTM2LCJpYXQiOjE3NjIwODg1MzZ9.C1AZMsJRqMWYrEhrziFK0V2EMOhiGSAx27cfIImTFQ4] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[191] Content-Type:[application/json] Postman-Token:[83fa7688-6c5a-4198-a915-101390b9c58a] User-Agent:[PostmanRuntime/7.49.1]]
+2025/11/02 20:04:07 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:04:07 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:04:07 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:05:49 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:05:49 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:05:49 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:08:01 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:08:01 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:08:01 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:08:32 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:08:32 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:08:32 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:09:37 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:09:37 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:09:37 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:11:00 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:11:00 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:11:00 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:11:59 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:11:59 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:11:59 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:14:56 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:14:56 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:14:56 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:15:22 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:15:22 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:15:22 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:15:40 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:15:40 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:15:40 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:16:15 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:16:15 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:16:15 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:17:03 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:17:03 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:17:03 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:17:56 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:17:56 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:17:56 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:18:24 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:18:24 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:18:24 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:21:49 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:21:49 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:21:49 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:24:42 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:24:42 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:24:42 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:29:57 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:29:57 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:29:57 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:33:10 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:33:10 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:33:10 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:33:11 migrateDb.go:42: ⚠️  AutoMigrate gagal untuk *entities.Parcel, mencoba migrasi aman: ERROR: relation "idx_wells_shipments_code" already exists (SQLSTATE 42P07)
+2025/11/02 20:34:15 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:34:15 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:34:15 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:34:28 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:34:28 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:34:28 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:47:56 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:47:56 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:47:56 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:50:45 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:50:45 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:50:45 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:52:45 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:52:45 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:52:45 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:53:12 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:53:12 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:53:12 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:53:42 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:53:42 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:53:42 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:54:46 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:54:46 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:54:46 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:54:47 server.go:57: [INFO] Initializing server...
+2025/11/02 20:54:47 server.go:70: [INFO] Setting up router...
+2025/11/02 20:54:47 server.go:109: [INFO] All routes have been auto-seeded to database
+2025/11/02 20:54:47 server.go:72: [INFO] Router setup completed.
+2025/11/02 20:54:47 server.go:115: [INFO] Starting server at :8080...
+2025/11/02 20:54:51 server.go:79: [DEBUG] Request to POST /api/v1/warehouses
+2025/11/02 20:54:51 server.go:80: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYyMTc0OTM2LCJpYXQiOjE3NjIwODg1MzZ9.C1AZMsJRqMWYrEhrziFK0V2EMOhiGSAx27cfIImTFQ4] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[191] Content-Type:[application/json] Postman-Token:[c7d4ce17-c1d0-4b37-9171-8ac87c8f0def] User-Agent:[PostmanRuntime/7.49.1]]
+2025/11/02 20:55:37 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:55:37 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:55:37 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:56:10 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:56:10 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:56:10 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:56:10 server.go:57: [INFO] Initializing server...
+2025/11/02 20:56:10 server.go:70: [INFO] Setting up router...
+2025/11/02 20:56:10 server.go:109: [INFO] All routes have been auto-seeded to database
+2025/11/02 20:56:10 server.go:72: [INFO] Router setup completed.
+2025/11/02 20:56:10 server.go:115: [INFO] Starting server at :8080...
+2025/11/02 20:56:45 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:56:45 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:56:45 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:57:08 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:57:08 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:57:08 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:57:24 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:57:24 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:57:24 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:57:42 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:57:42 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:57:42 postgres.go:33: ✅ PostgreSQL connected
+2025/11/02 20:58:09 server.go:46: [INFO] Logging initialized. Outputting to terminal and file.
+2025/11/02 20:58:09 redisClient.go:28: ✅ Connected to Redis
+2025/11/02 20:58:09 postgres.go:33: ✅ PostgreSQL connected

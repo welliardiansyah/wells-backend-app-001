@@ -1,0 +1,306 @@
+2025/10/30 15:30:20 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 15:30:20 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 15:30:20 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 15:30:49 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 15:30:49 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 15:30:49 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 15:30:50 server.go:55: [INFO] Initializing server...
+2025/10/30 15:30:50 server.go:68: [INFO] Setting up router...
+2025/10/30 15:30:50 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 15:30:50 server.go:70: [INFO] Router setup completed.
+2025/10/30 15:30:50 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 15:35:42 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 15:35:42 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 15:35:42 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 15:35:42 server.go:55: [INFO] Initializing server...
+2025/10/30 15:35:42 server.go:68: [INFO] Setting up router...
+2025/10/30 15:35:42 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 15:35:42 server.go:70: [INFO] Router setup completed.
+2025/10/30 15:35:42 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 15:36:40 server.go:77: [DEBUG] Request to POST /api/v1/users/login
+2025/10/30 15:36:40 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[69] Content-Type:[application/json] Postman-Token:[3eeb07da-0603-4e51-b3af-f1b477e06af7] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:38:14 server.go:77: [DEBUG] Request to POST /api/v1/users/logout
+2025/10/30 15:38:14 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhNzI3YjhlMS1hZTY2LTRhOTYtYTc2YS1iOTVkYjdhMGZjMmEiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzLWFwaSIsImV4cCI6MTc1OTA2OTk5NSwiaWF0IjoxNzU4OTgzNTk1fQ.2BWRd28LEPtS2hZsGb-qBQukGczko4NbUMaW79kiwZI] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[0] Postman-Token:[dfd02c71-dd61-46d4-b2d9-b27d440b0fd1] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:38:27 server.go:77: [DEBUG] Request to POST /api/v1/users/logout
+2025/10/30 15:38:27 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxODk5ODAwLCJpYXQiOjE3NjE4MTM0MDB9.Rm7kZzojW7PVHDc4XKSXIUHRMD7j6PHMbOnxTSPHdw4] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[0] Postman-Token:[f26a3f96-9467-46bb-8900-d29c381556d9] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:39:30 server.go:77: [DEBUG] Request to POST /api/v1/users/login
+2025/10/30 15:39:30 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[69] Content-Type:[application/json] Postman-Token:[94de284b-0154-4c23-91ec-92b74f0fa554] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:39:56 server.go:77: [DEBUG] Request to POST /api/v1/users/logout
+2025/10/30 15:39:56 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxODk5OTcwLCJpYXQiOjE3NjE4MTM1NzB9.G7KRxmVI1_t_bGIF6COwaFqsa0A3k2bOQKU5UlDIVQ0] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[0] Postman-Token:[647ddb3b-f6f0-4287-ad4a-095d63b406a9] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:46:19 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 15:46:19 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 15:46:19 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 15:46:20 server.go:55: [INFO] Initializing server...
+2025/10/30 15:46:20 server.go:68: [INFO] Setting up router...
+2025/10/30 15:46:20 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 15:46:20 server.go:70: [INFO] Router setup completed.
+2025/10/30 15:46:20 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 15:50:59 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 15:50:59 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 15:50:59 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 15:51:00 server.go:55: [INFO] Initializing server...
+2025/10/30 15:51:00 server.go:68: [INFO] Setting up router...
+2025/10/30 15:51:00 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 15:51:00 server.go:70: [INFO] Router setup completed.
+2025/10/30 15:51:00 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 15:51:06 server.go:77: [DEBUG] Request to POST /api/v1/users/logout
+2025/10/30 15:51:06 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxODk5OTcwLCJpYXQiOjE3NjE4MTM1NzB9.G7KRxmVI1_t_bGIF6COwaFqsa0A3k2bOQKU5UlDIVQ0] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[0] Postman-Token:[97a08462-85a9-494d-82d2-483583a3af2a] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:51:14 server.go:77: [DEBUG] Request to POST /api/v1/users/login
+2025/10/30 15:51:14 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[69] Content-Type:[application/json] Postman-Token:[b8e0ac39-933d-4592-b8de-14708cff0162] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:51:23 server.go:77: [DEBUG] Request to POST /api/v1/users/logout
+2025/10/30 15:51:23 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAwNjc0LCJpYXQiOjE3NjE4MTQyNzR9.rju2efT6GZiQ2H4k1BNKIYXRV4HpNxkTTHUTnTiUw9w] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[0] Postman-Token:[27ffddc4-0089-4eec-a3cb-77903b15f640] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:54:23 server.go:77: [DEBUG] Request to POST /api/v1/users/logout
+2025/10/30 15:54:23 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAwNjc0LCJpYXQiOjE3NjE4MTQyNzR9.rju2efT6GZiQ2H4k1BNKIYXRV4HpNxkTTHUTnTiUw9w] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[0] Postman-Token:[efe8199b-7c30-46d6-b8e7-eb43e773b463] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:54:35 server.go:77: [DEBUG] Request to POST /api/v1/users/login
+2025/10/30 15:54:35 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[69] Content-Type:[application/json] Postman-Token:[2a90f821-2afe-46c5-ba93-4eb307cb86b4] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:54:48 server.go:77: [DEBUG] Request to POST /api/v1/users/logout
+2025/10/30 15:54:48 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAwODc1LCJpYXQiOjE3NjE4MTQ0NzV9.PS-BSlvRSayLTDnIHPDrmeZJz0h3vZ0Bzcpxi4Huolo] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[0] Postman-Token:[10e7c657-8708-49cb-b228-b996102c9b2e] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:57:31 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 15:57:31 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 15:57:31 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 15:57:31 server.go:55: [INFO] Initializing server...
+2025/10/30 15:57:31 server.go:68: [INFO] Setting up router...
+2025/10/30 15:57:31 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 15:57:31 server.go:70: [INFO] Router setup completed.
+2025/10/30 15:57:31 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 15:57:44 server.go:77: [DEBUG] Request to POST /api/v1/users/logout
+2025/10/30 15:57:44 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAwODc1LCJpYXQiOjE3NjE4MTQ0NzV9.PS-BSlvRSayLTDnIHPDrmeZJz0h3vZ0Bzcpxi4Huolo] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[0] Postman-Token:[c276b64b-34e6-4660-b182-1d8c453c63c7] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:58:02 server.go:77: [DEBUG] Request to POST /api/v1/users/login
+2025/10/30 15:58:02 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[69] Content-Type:[application/json] Postman-Token:[d15552e1-a6d5-4fb1-b4ec-9b8991752c26] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:58:18 server.go:77: [DEBUG] Request to POST /api/v1/users/logout
+2025/10/30 15:58:18 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAxMDgyLCJpYXQiOjE3NjE4MTQ2ODJ9.CSC_vj28B2beHJE6gVNerkYOu2EaihmD6UANravVABg] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[0] Postman-Token:[d6717820-8160-4f04-8240-12c8ba4b87c1] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:58:21 server.go:77: [DEBUG] Request to GET /api/v1/users/
+2025/10/30 15:58:21 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAxMDgyLCJpYXQiOjE3NjE4MTQ2ODJ9.CSC_vj28B2beHJE6gVNerkYOu2EaihmD6UANravVABg] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[06b99f2e-fa3c-409b-a5b1-771ed46121b1] Referer:[http://localhost:8080/api/v1/users?page=1&limit=10] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:58:25 server.go:77: [DEBUG] Request to GET /api/v1/users/
+2025/10/30 15:58:25 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAxMDgyLCJpYXQiOjE3NjE4MTQ2ODJ9.CSC_vj28B2beHJE6gVNerkYOu2EaihmD6UANravVABg] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[b279ee3a-76fc-437d-ba4e-3359873bd41d] Referer:[http://localhost:8080/api/v1/users?page=1&limit=10] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:58:29 server.go:77: [DEBUG] Request to POST /api/v1/users/login
+2025/10/30 15:58:29 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[69] Content-Type:[application/json] Postman-Token:[aac948f1-6a6d-48e8-880b-8d0258107e80] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 15:58:40 server.go:77: [DEBUG] Request to GET /api/v1/users/
+2025/10/30 15:58:40 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAxMDgyLCJpYXQiOjE3NjE4MTQ2ODJ9.CSC_vj28B2beHJE6gVNerkYOu2EaihmD6UANravVABg] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[ebd62e7b-6d83-484c-91ca-db19edbb15bd] Referer:[http://localhost:8080/api/v1/users?page=1&limit=10] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:00:41 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 16:00:41 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 16:00:41 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 16:00:41 server.go:55: [INFO] Initializing server...
+2025/10/30 16:00:41 server.go:68: [INFO] Setting up router...
+2025/10/30 16:00:41 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 16:00:41 server.go:70: [INFO] Router setup completed.
+2025/10/30 16:00:41 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 16:00:54 server.go:77: [DEBUG] Request to GET /api/v1/users/
+2025/10/30 16:00:54 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAxMTA5LCJpYXQiOjE3NjE4MTQ3MDl9.Iw8BG7LhzDsGEU5ZLjmzE4ZoO3Q0QSn-SCPtyRoTjzw] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[bc33956b-28c1-45d9-be96-8fe346f524a5] Referer:[http://localhost:8080/api/v1/users?page=1&limit=10] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:00:57 server.go:77: [DEBUG] Request to POST /api/v1/users/logout
+2025/10/30 16:00:57 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAxMDgyLCJpYXQiOjE3NjE4MTQ2ODJ9.CSC_vj28B2beHJE6gVNerkYOu2EaihmD6UANravVABg] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[0] Postman-Token:[89900da5-9c17-492c-bc1c-047fa2852688] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:01:06 server.go:77: [DEBUG] Request to POST /api/v1/users/login
+2025/10/30 16:01:06 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[69] Content-Type:[application/json] Postman-Token:[fd00c821-2cd8-4964-b9a8-4d694fc613a6] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:01:16 server.go:77: [DEBUG] Request to POST /api/v1/users/logout
+2025/10/30 16:01:16 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAxMjY2LCJpYXQiOjE3NjE4MTQ4NjZ9.pQq0WMb48HMvngUqzIsDjpDW-2Ud3ezo7wzzHUvfz4I] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[0] Postman-Token:[a9017368-f049-4056-ba11-e48aa365edfc] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:01:21 server.go:77: [DEBUG] Request to GET /api/v1/users/
+2025/10/30 16:01:21 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAxMjY2LCJpYXQiOjE3NjE4MTQ4NjZ9.pQq0WMb48HMvngUqzIsDjpDW-2Ud3ezo7wzzHUvfz4I] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[f3c3bb1c-1842-4612-bd93-1dd31e7ebde3] Referer:[http://localhost:8080/api/v1/users?page=1&limit=10] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:05:20 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 16:05:20 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 16:05:20 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 16:05:20 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 16:05:20 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 16:05:20 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 16:05:20 server.go:55: [INFO] Initializing server...
+2025/10/30 16:05:20 server.go:55: [INFO] Initializing server...
+2025/10/30 16:05:20 server.go:68: [INFO] Setting up router...
+2025/10/30 16:05:20 server.go:68: [INFO] Setting up router...
+2025/10/30 16:05:20 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 16:05:20 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 16:05:20 server.go:70: [INFO] Router setup completed.
+2025/10/30 16:05:20 server.go:70: [INFO] Router setup completed.
+2025/10/30 16:05:20 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 16:05:20 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 16:05:20 server.go:114: [ERROR] Failed to start server: listen tcp :8080: bind: address already in use
+2025/10/30 16:14:55 server.go:77: [DEBUG] Request to POST /api/v1/users/login
+2025/10/30 16:14:55 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[69] Content-Type:[application/json] Postman-Token:[a0e9960a-8291-4485-a3c7-ce2126b26128] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:15:05 server.go:77: [DEBUG] Request to GET /api/v1/users/
+2025/10/30 16:15:05 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAyMDk1LCJpYXQiOjE3NjE4MTU2OTV9.KPiB-0rfqcQY4U2M8qL2wDsMbLmI06V3jQqHprCy_1w] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[609bac4b-2793-4fde-ac16-74f80745dbb4] Referer:[http://localhost:8080/api/v1/users?page=1&limit=10] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:15:15 server.go:77: [DEBUG] Request to POST /api/v1/users/logout
+2025/10/30 16:15:15 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAyMDk1LCJpYXQiOjE3NjE4MTU2OTV9.KPiB-0rfqcQY4U2M8qL2wDsMbLmI06V3jQqHprCy_1w] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[0] Postman-Token:[65780c76-71ab-4ac0-9701-0cac4a2f4c5c] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:15:31 server.go:77: [DEBUG] Request to GET /api/v1/users/
+2025/10/30 16:15:31 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAyMDk1LCJpYXQiOjE3NjE4MTU2OTV9.KPiB-0rfqcQY4U2M8qL2wDsMbLmI06V3jQqHprCy_1w] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[1baf7322-e238-4784-94d2-3c20422fca34] Referer:[http://localhost:8080/api/v1/users?page=1&limit=10] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:15:49 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 16:15:49 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 16:15:49 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 16:15:49 server.go:55: [INFO] Initializing server...
+2025/10/30 16:15:49 server.go:68: [INFO] Setting up router...
+2025/10/30 16:15:49 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 16:15:49 server.go:70: [INFO] Router setup completed.
+2025/10/30 16:15:49 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 16:15:53 server.go:77: [DEBUG] Request to GET /api/v1/users/
+2025/10/30 16:15:53 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAyMDk1LCJpYXQiOjE3NjE4MTU2OTV9.KPiB-0rfqcQY4U2M8qL2wDsMbLmI06V3jQqHprCy_1w] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[1ed15796-913c-478f-8b58-a00aa94a6e92] Referer:[http://localhost:8080/api/v1/users?page=1&limit=10] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:15:56 server.go:77: [DEBUG] Request to POST /api/v1/users/login
+2025/10/30 16:15:56 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[69] Content-Type:[application/json] Postman-Token:[4da1fae9-a494-43f6-9c96-5130aaae1b4f] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:16:04 server.go:77: [DEBUG] Request to GET /api/v1/users/
+2025/10/30 16:16:04 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAyMTU3LCJpYXQiOjE3NjE4MTU3NTd9.saQ8XW58HJsVFKGjHZItTYDP_RbVx6uYLek3KoJnMCQ] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[4c7c5919-efa9-4046-9c96-a2b136385260] Referer:[http://localhost:8080/api/v1/users?page=1&limit=10] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:16:31 server.go:77: [DEBUG] Request to GET /api/v1/users/
+2025/10/30 16:16:31 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAyMTU3LCJpYXQiOjE3NjE4MTU3NTd9.saQ8XW58HJsVFKGjHZItTYDP_RbVx6uYLek3KoJnMCQ] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[9b42d415-70c1-4e01-bd1a-a3e3c37ccede] Referer:[http://localhost:8080/api/v1/users?page=1&limit=10] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:16:36 server.go:77: [DEBUG] Request to POST /api/v1/users/login
+2025/10/30 16:16:36 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[69] Content-Type:[application/json] Postman-Token:[0cb1ccf5-9c8e-42aa-b79b-12c7c1463889] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:16:44 server.go:77: [DEBUG] Request to GET /api/v1/users/
+2025/10/30 16:16:44 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAyMTk2LCJpYXQiOjE3NjE4MTU3OTZ9.EaOUi68NeKFQb8euH38VA9bk2MtRJ-xNjBlY0ZwfVF0] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[89f465b6-d1d6-48d1-b006-16301155a026] Referer:[http://localhost:8080/api/v1/users?page=1&limit=10] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:17:06 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 16:17:06 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 16:17:06 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 16:17:07 server.go:55: [INFO] Initializing server...
+2025/10/30 16:17:07 server.go:68: [INFO] Setting up router...
+2025/10/30 16:17:07 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 16:17:07 server.go:70: [INFO] Router setup completed.
+2025/10/30 16:17:07 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 16:17:17 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 16:17:17 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 16:17:17 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 16:17:17 server.go:55: [INFO] Initializing server...
+2025/10/30 16:17:17 server.go:68: [INFO] Setting up router...
+2025/10/30 16:17:17 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 16:17:17 server.go:70: [INFO] Router setup completed.
+2025/10/30 16:17:17 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 16:17:23 server.go:77: [DEBUG] Request to GET /api/v1/users/
+2025/10/30 16:17:23 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAyMTk2LCJpYXQiOjE3NjE4MTU3OTZ9.EaOUi68NeKFQb8euH38VA9bk2MtRJ-xNjBlY0ZwfVF0] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[e8e7b4fa-37d8-42f3-8ac9-9c09b1624a45] Referer:[http://localhost:8080/api/v1/users?page=1&limit=10] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:17:28 server.go:77: [DEBUG] Request to POST /api/v1/users/login
+2025/10/30 16:17:28 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[69] Content-Type:[application/json] Postman-Token:[19090faf-176b-47d7-8dda-1e5e72d0635d] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:52:54 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 16:52:54 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 16:52:54 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 16:52:54 server.go:55: [INFO] Initializing server...
+2025/10/30 16:52:54 server.go:68: [INFO] Setting up router...
+2025/10/30 16:52:54 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 16:52:54 server.go:70: [INFO] Router setup completed.
+2025/10/30 16:52:54 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 16:52:57 server.go:77: [DEBUG] Request to GET /api/v1/profile
+2025/10/30 16:52:57 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[08ed86ca-86cd-41e6-bfe6-de1a56fe2a17] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:53:15 server.go:77: [DEBUG] Request to GET /api/v1/profile
+2025/10/30 16:53:15 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[f78dc9e0-3f54-435f-af01-90391ecdc762] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:53:23 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 16:53:23 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 16:53:23 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 16:53:23 server.go:55: [INFO] Initializing server...
+2025/10/30 16:53:23 server.go:68: [INFO] Setting up router...
+2025/10/30 16:53:23 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 16:53:23 server.go:70: [INFO] Router setup completed.
+2025/10/30 16:53:23 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 16:53:30 server.go:77: [DEBUG] Request to GET /api/v1/profile
+2025/10/30 16:53:30 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[32aa55bc-93fe-4e53-b1bc-697b9ed47441] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:53:49 server.go:77: [DEBUG] Request to GET /api/v1/profile
+2025/10/30 16:53:49 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[d5c7868e-592d-4563-b78f-c9f93f16fedc] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:54:04 server.go:77: [DEBUG] Request to GET /api/v1/users/profile
+2025/10/30 16:54:04 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[e979bd2d-df90-446c-bb36-3b305ab76209] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:54:10 server.go:77: [DEBUG] Request to GET /api/v1/users/profile
+2025/10/30 16:54:10 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAyMTk2LCJpYXQiOjE3NjE4MTU3OTZ9.EaOUi68NeKFQb8euH38VA9bk2MtRJ-xNjBlY0ZwfVF0] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[c3a5f3ef-d26b-4a85-b42d-bb5a04fe61e4] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:54:14 server.go:77: [DEBUG] Request to POST /api/v1/users/login
+2025/10/30 16:54:14 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[69] Content-Type:[application/json] Postman-Token:[114a5856-13c8-4cb4-aa05-654539403f48] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:54:23 server.go:77: [DEBUG] Request to GET /api/v1/users/profile
+2025/10/30 16:54:23 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTA0NDU1LCJpYXQiOjE3NjE4MTgwNTV9.SoubJ0ivSUstCLIQjE0v5cMLi2zoxLJmt7dAYVOnO04] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[0bf7c1d8-8274-46b9-b3df-c52dbdd16e04] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:56:14 server.go:77: [DEBUG] Request to GET /api/v1/users/profile
+2025/10/30 16:56:14 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTA0NDU1LCJpYXQiOjE3NjE4MTgwNTV9.SoubJ0ivSUstCLIQjE0v5cMLi2zoxLJmt7dAYVOnO04] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[db79b4d8-3961-4220-be05-515b0e652281] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:56:23 server.go:77: [DEBUG] Request to GET /api/v1/users/profile
+2025/10/30 16:56:23 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTA0NDU1LCJpYXQiOjE3NjE4MTgwNTV9.SoubJ0ivSUstCLIQjE0v5cMLi2zoxLJmt7dAYVOnO04] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[36a13c9a-199a-4c06-bd2c-341b0a624a5f] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 16:58:07 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 16:58:07 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 16:58:07 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 16:58:07 server.go:55: [INFO] Initializing server...
+2025/10/30 16:58:07 server.go:68: [INFO] Setting up router...
+2025/10/30 16:58:07 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 16:58:07 server.go:70: [INFO] Router setup completed.
+2025/10/30 16:58:07 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 16:58:15 server.go:77: [DEBUG] Request to GET /api/v1/users/profile
+2025/10/30 16:58:15 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTA0NDU1LCJpYXQiOjE3NjE4MTgwNTV9.SoubJ0ivSUstCLIQjE0v5cMLi2zoxLJmt7dAYVOnO04] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[98a3e602-f86e-4b55-88ce-16b48040ea4b] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 17:00:42 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 17:00:42 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 17:00:42 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 17:00:42 server.go:55: [INFO] Initializing server...
+2025/10/30 17:00:42 server.go:68: [INFO] Setting up router...
+2025/10/30 17:00:42 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 17:00:42 server.go:70: [INFO] Router setup completed.
+2025/10/30 17:00:42 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 17:00:47 server.go:77: [DEBUG] Request to GET /api/v1/users/profile
+2025/10/30 17:00:47 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTA0NDU1LCJpYXQiOjE3NjE4MTgwNTV9.SoubJ0ivSUstCLIQjE0v5cMLi2zoxLJmt7dAYVOnO04] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[56ed8d83-a97b-400e-afa1-c4099d766976] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 17:01:49 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 17:01:49 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 17:01:49 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 17:01:49 server.go:55: [INFO] Initializing server...
+2025/10/30 17:01:49 server.go:68: [INFO] Setting up router...
+2025/10/30 17:01:49 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 17:01:49 server.go:70: [INFO] Router setup completed.
+2025/10/30 17:01:49 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 17:01:53 server.go:77: [DEBUG] Request to GET /api/v1/users/profile
+2025/10/30 17:01:53 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTA0NDU1LCJpYXQiOjE3NjE4MTgwNTV9.SoubJ0ivSUstCLIQjE0v5cMLi2zoxLJmt7dAYVOnO04] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[5c56f2b3-f21f-4de4-81fb-28214fca61d5] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 17:03:06 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 17:03:06 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 17:03:06 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 17:03:06 server.go:55: [INFO] Initializing server...
+2025/10/30 17:03:06 server.go:68: [INFO] Setting up router...
+2025/10/30 17:03:06 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 17:03:06 server.go:70: [INFO] Router setup completed.
+2025/10/30 17:03:06 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 17:03:10 server.go:77: [DEBUG] Request to GET /api/v1/users/profile
+2025/10/30 17:03:10 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTA0NDU1LCJpYXQiOjE3NjE4MTgwNTV9.SoubJ0ivSUstCLIQjE0v5cMLi2zoxLJmt7dAYVOnO04] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[dc50eb57-27c3-4c97-8d42-9cbc52a3fada] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 17:04:03 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 17:04:03 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 17:04:03 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 17:04:04 server.go:55: [INFO] Initializing server...
+2025/10/30 17:04:04 server.go:68: [INFO] Setting up router...
+2025/10/30 17:04:04 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 17:04:04 server.go:70: [INFO] Router setup completed.
+2025/10/30 17:04:04 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 17:04:09 server.go:77: [DEBUG] Request to GET /api/v1/users/profile
+2025/10/30 17:04:09 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTA0NDU1LCJpYXQiOjE3NjE4MTgwNTV9.SoubJ0ivSUstCLIQjE0v5cMLi2zoxLJmt7dAYVOnO04] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[e5ddb87f-81c1-4397-b03e-588d6228d9da] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 17:07:20 server.go:44: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 17:07:20 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 17:07:20 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 17:07:20 server.go:55: [INFO] Initializing server...
+2025/10/30 17:07:20 server.go:68: [INFO] Setting up router...
+2025/10/30 17:07:20 server.go:105: [INFO] All routes have been auto-seeded to database
+2025/10/30 17:07:20 server.go:70: [INFO] Router setup completed.
+2025/10/30 17:07:20 server.go:111: [INFO] Starting server at :8080...
+2025/10/30 17:07:24 server.go:77: [DEBUG] Request to GET /api/v1/users/profile
+2025/10/30 17:07:24 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTA0NDU1LCJpYXQiOjE3NjE4MTgwNTV9.SoubJ0ivSUstCLIQjE0v5cMLi2zoxLJmt7dAYVOnO04] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[dddb2fc7-d18c-4101-a51f-ae6b23300056] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 17:07:33 server.go:77: [DEBUG] Request to GET /api/v1/users/
+2025/10/30 17:07:33 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTAyMTk2LCJpYXQiOjE3NjE4MTU3OTZ9.EaOUi68NeKFQb8euH38VA9bk2MtRJ-xNjBlY0ZwfVF0] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[5a9bb7d3-c86d-4071-a950-149b9ddae7c0] Referer:[http://localhost:8080/api/v1/users?page=1&limit=10] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 17:07:40 server.go:77: [DEBUG] Request to GET /api/v1/users/7e099a82-69ce-47ed-ba04-f5bdb670137e
+2025/10/30 17:07:40 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhNzI3YjhlMS1hZTY2LTRhOTYtYTc2YS1iOTVkYjdhMGZjMmEiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzLWFwaSIsImV4cCI6MTc1ODI2NzM3NywiaWF0IjoxNzU4MTgwOTc3fQ.L2AMknU95aOMBFb4GZRyfSnQWNVMwTSs1H2ktfsMuPY] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[9a2112a7-a449-4e31-a224-0bd2ac131458] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 17:07:45 server.go:77: [DEBUG] Request to GET /api/v1/users/profile
+2025/10/30 17:07:45 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTA0NDU1LCJpYXQiOjE3NjE4MTgwNTV9.SoubJ0ivSUstCLIQjE0v5cMLi2zoxLJmt7dAYVOnO04] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[a7a67e2b-6410-48f7-bbf7-7b05d2b4ead9] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 17:09:20 server.go:77: [DEBUG] Request to GET /api/v1/users/profile
+2025/10/30 17:09:20 server.go:78: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTA0NDU1LCJpYXQiOjE3NjE4MTgwNTV9.SoubJ0ivSUstCLIQjE0v5cMLi2zoxLJmt7dAYVOnO04] Cache-Control:[no-cache] Connection:[keep-alive] Postman-Token:[e0b15841-c792-46d6-a135-c8177651cc58] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 21:12:09 server.go:45: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 21:12:09 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 21:12:09 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 21:12:09 server.go:56: [INFO] Initializing server...
+2025/10/30 21:12:09 server.go:69: [INFO] Setting up router...
+2025/10/30 21:12:09 server.go:107: [INFO] All routes have been auto-seeded to database
+2025/10/30 21:12:09 server.go:71: [INFO] Router setup completed.
+2025/10/30 21:12:09 server.go:113: [INFO] Starting server at :8080...
+2025/10/30 21:13:01 server.go:45: [INFO] Logging initialized. Outputting to terminal and file.
+2025/10/30 21:13:01 redisClient.go:28: ✅ Connected to Redis
+2025/10/30 21:13:01 postgres.go:33: ✅ PostgreSQL connected
+2025/10/30 21:13:02 server.go:56: [INFO] Initializing server...
+2025/10/30 21:13:02 server.go:69: [INFO] Setting up router...
+2025/10/30 21:13:02 server.go:107: [INFO] All routes have been auto-seeded to database
+2025/10/30 21:13:02 server.go:71: [INFO] Router setup completed.
+2025/10/30 21:13:02 server.go:113: [INFO] Starting server at :8080...
+2025/10/30 21:17:34 server.go:78: [DEBUG] Request to POST /api/v1/supplier/
+2025/10/30 21:17:34 server.go:79: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[162] Content-Type:[application/json] Postman-Token:[5294029c-338a-42a0-b49f-06963acba60e] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 21:17:41 server.go:78: [DEBUG] Request to POST /api/v1/supplier/
+2025/10/30 21:17:41 server.go:79: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTA0NDU1LCJpYXQiOjE3NjE4MTgwNTV9.SoubJ0ivSUstCLIQjE0v5cMLi2zoxLJmt7dAYVOnO04] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[162] Content-Type:[application/json] Postman-Token:[3f5e1b78-4f0b-4dcc-adec-859442db8f7a] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 21:17:47 server.go:78: [DEBUG] Request to POST /api/v1/users/login
+2025/10/30 21:17:47 server.go:79: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[69] Content-Type:[application/json] Postman-Token:[e156bf6a-b493-4090-862b-c9c9c6d0e697] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 21:17:56 server.go:78: [DEBUG] Request to POST /api/v1/supplier/
+2025/10/30 21:17:56 server.go:79: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTIwMjY3LCJpYXQiOjE3NjE4MzM4Njd9.Igm1UzYkdF93ewKb1lHNHN3laDL8nWC0J5cdAiGZE0k] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[162] Content-Type:[application/json] Postman-Token:[16b04385-b423-472c-b88a-4675ca3f5b76] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 21:18:39 server.go:78: [DEBUG] Request to GET /api/v1/path-route
+2025/10/30 21:18:39 server.go:79: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhNzI3YjhlMS1hZTY2LTRhOTYtYTc2YS1iOTVkYjdhMGZjMmEiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzLWFwaSIsImV4cCI6MTc2MTM3MTY4MiwiaWF0IjoxNzYxMjg1MjgyfQ.9SPdZJ_wNdYpEmKkQ_vdQ3_V5xVQUAt8CfCF3Uxf8yA] Cache-Control:[no-cache] Connection:[keep-alive] Content-Type:[application/json] Postman-Token:[006dd98d-6cd2-484e-a004-2ad5e390b203] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 21:18:51 server.go:78: [DEBUG] Request to GET /api/v1/path-route
+2025/10/30 21:18:51 server.go:79: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTIwMjY3LCJpYXQiOjE3NjE4MzM4Njd9.Igm1UzYkdF93ewKb1lHNHN3laDL8nWC0J5cdAiGZE0k] Cache-Control:[no-cache] Connection:[keep-alive] Content-Type:[application/json] Postman-Token:[f2bdef7b-bd19-4c60-b6f5-9083b44c9d3b] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 21:19:57 server.go:78: [DEBUG] Request to POST /api/v1/route-access/create
+2025/10/30 21:19:57 server.go:79: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTIwMjY3LCJpYXQiOjE3NjE4MzM4Njd9.Igm1UzYkdF93ewKb1lHNHN3laDL8nWC0J5cdAiGZE0k] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[121] Content-Type:[application/json] Postman-Token:[28ea416d-c531-43f6-a63b-48ffa77b9f40] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 21:20:01 server.go:78: [DEBUG] Request to POST /api/v1/supplier/
+2025/10/30 21:20:01 server.go:79: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTIwMjY3LCJpYXQiOjE3NjE4MzM4Njd9.Igm1UzYkdF93ewKb1lHNHN3laDL8nWC0J5cdAiGZE0k] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[162] Content-Type:[application/json] Postman-Token:[e946df89-a2a7-4713-b5be-aad4beb799a7] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 21:21:44 server.go:78: [DEBUG] Request to PUT /api/v1/supplier/26266f5d-5689-443c-8260-6db107046aeb
+2025/10/30 21:21:44 server.go:79: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTIwMjY3LCJpYXQiOjE3NjE4MzM4Njd9.Igm1UzYkdF93ewKb1lHNHN3laDL8nWC0J5cdAiGZE0k] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[162] Content-Type:[application/json] Postman-Token:[f6913142-71be-43a9-b417-4fc5932ef68d] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 21:21:59 server.go:78: [DEBUG] Request to GET /api/v1/path-route
+2025/10/30 21:21:59 server.go:79: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTIwMjY3LCJpYXQiOjE3NjE4MzM4Njd9.Igm1UzYkdF93ewKb1lHNHN3laDL8nWC0J5cdAiGZE0k] Cache-Control:[no-cache] Connection:[keep-alive] Content-Type:[application/json] Postman-Token:[1e1391b1-7c84-4c45-90c7-0c6d723da847] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 21:22:35 server.go:78: [DEBUG] Request to POST /api/v1/route-access/create
+2025/10/30 21:22:35 server.go:79: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTIwMjY3LCJpYXQiOjE3NjE4MzM4Njd9.Igm1UzYkdF93ewKb1lHNHN3laDL8nWC0J5cdAiGZE0k] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[123] Content-Type:[application/json] Postman-Token:[a4a995bc-593f-4146-81f1-03ce1828edbf] User-Agent:[PostmanRuntime/7.49.0]]
+2025/10/30 21:22:38 server.go:78: [DEBUG] Request to PUT /api/v1/supplier/26266f5d-5689-443c-8260-6db107046aeb
+2025/10/30 21:22:38 server.go:79: [DEBUG] Headers: map[Accept:[*/*] Accept-Encoding:[gzip, deflate, br] Authorization:[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzNWMzYzFhZC1hNDQwLTQ5NGYtYWJkNy0zZmIyYmE2MjFjNTUiLCJlbWFpbCI6IndlbGxzQGdvbGFuZy5jb20iLCJyb2xlcyI6WyJBZG1pbiJdLCJwZXJtaXNzaW9ucyI6W3sibmFtZSI6IkFkbWluIiwiY2FuX2NyZWF0ZSI6dHJ1ZSwiY2FuX3JlYWQiOnRydWUsImNhbl91cGRhdGUiOnRydWUsImNhbl9kZWxldGUiOnRydWUsImNhbl9leHBvcnQiOnRydWUsImNhbl9pbXBvcnQiOnRydWUsImNhbl92aWV3Ijp0cnVlfV0sImlzcyI6IndlbGxzIiwiZXhwIjoxNzYxOTIwMjY3LCJpYXQiOjE3NjE4MzM4Njd9.Igm1UzYkdF93ewKb1lHNHN3laDL8nWC0J5cdAiGZE0k] Cache-Control:[no-cache] Connection:[keep-alive] Content-Length:[162] Content-Type:[application/json] Postman-Token:[f843f77c-faa2-4073-a495-49e8ba8da918] User-Agent:[PostmanRuntime/7.49.0]]
